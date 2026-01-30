@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Nouvelle Ecole{% endblock %}
+
+{% block body %}
+    <h1>Créer une nouvelle école</h1>
+
+    {{ include('school/_form.html.twig') }}
+
+    <a href="{{ path('app_school_index') }}"> Retour à la liste</a>
+{% endblock %}
